@@ -7,7 +7,7 @@
 </p>
 
 
-Companion code for *"Fast cube roots in Fp2 via the algebraic torus"* (https://ia.cr/2026/392).
+Companion code for *"Fast cube roots in Fp2 via the algebraic torus"* (https://ia.cr/2026/392). Published at CANS 2026 (https://link.springer.com/chapter/10.1007/978-981-92-7776-6_11).
 
 ## Methods
 
